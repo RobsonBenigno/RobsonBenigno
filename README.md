@@ -8,7 +8,7 @@
 
 ### 🚀 Sobre mim
 Sou apaixonado por tecnologia e por criar soluções digitais que facilitem o dia a dia das pessoas.  
-Minha trajetória profissional me deu uma base sólida em gestão, atendimento e resolução de problemas — habilidades que agora aplico no desenvolvimento de interfaces eficientes e intuitivas.  
+Minha trajetória profissional me deu uma base sólida em gestão, atendimento e resolução de problemas, habilidades que agora aplico no desenvolvimento de interfaces eficientes e intuitivas.  
 
 Atualmente, estou me aprofundando em:
 - 🌐 **HTML, CSS e JavaScript**  
